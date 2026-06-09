@@ -1,0 +1,20 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: #f5f5f5; }
+.container { display: flex; height: 100vh; }
+header { padding: 15px; background: #4285f4; color: white; }
+.sidebar { width: 250px; background: white; padding: 15px; border-right: 1px solid #ddd; }
+.sidebar button { width: 100%; padding: 10px; background: #4285f4; color: white; border: none; cursor: pointer; margin-bottom: 10px; }
+.doc-item { padding: 10px; margin: 5px 0; background: #f0f0f0; cursor: pointer; border-radius: 4px; }
+.doc-item.owner { border-left: 3px solid #4285f4; }
+.doc-item.shared { border-left: 3px solid #34a853; }
+.main { flex: 1; padding: 20px; }
+.toolbar { background: #fff; padding: 10px; border: 1px solid #ddd; margin-bottom: 10px; }
+.toolbar button { padding: 5px 10px; margin: 2px; border: 1px solid #ddd; background: white; cursor: pointer; }
+.doc-title { width: 100%; padding: 10px; font-size: 24px; border: none; border-bottom: 1px solid #ddd; margin-bottom: 10px; }
+.editor { width: 100%; height: 400px; padding: 15px; border: 1px solid #ddd; background: white; overflow-y: auto; }
+.actions { margin-top: 15px; }
+.actions button { padding: 10px 20px; margin: 5px; background: #4285f4; color: white; border: none; cursor: pointer; }
+.modal { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); display: flex; justify-content: center; align-items: center; }
+.modal-content { background: white; padding: 30px; border-radius: 8px; }
+.modal-content input { width: 100%; padding: 10px; margin: 10px 0; }
+.modal-content button { padding: 10px 20px; margin: 5px; }
