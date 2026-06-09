@@ -1,0 +1,6 @@
+echo "services:
+  - type: web
+    name: ajaia-editor
+    env: node
+    buildCommand: npm install
+    startCommand: node server.js" > render.yaml
